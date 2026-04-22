@@ -88,6 +88,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@adraffy/ens-normalize@npm:^1.11.1":
+  version: 1.11.1
+  resolution: "@adraffy/ens-normalize@npm:1.11.1"
+  checksum: 10/dd19274d9fcaf99bf08a62b64e54f4748de11b235767addbd3f7385ae1b7777bd704d17ff003ffaa3295a0b9d035929381cf3b38329c96260bff96aab8ad7b37
+  languageName: node
+  linkType: hard
+
 "@ampproject/remapping@npm:^2.2.0":
   version: 2.3.0
   resolution: "@ampproject/remapping@npm:2.3.0"
@@ -955,6 +962,19 @@ __metadata:
   version: 0.1.0
   resolution: "@ensdomains/ens-validation@npm:0.1.0"
   checksum: 10/689d57543c871fce3ed4d67b66861405f477073bdab703b3fabad1a21153375c37122a0ae4bd3a130abe7da1d854642724b2aad392f4e5e63681e03cd9a6315d
+  languageName: node
+  linkType: hard
+
+"@ensdomains/ethers-patch-v5@npm:^0.0.4":
+  version: 0.0.4
+  resolution: "@ensdomains/ethers-patch-v5@npm:0.0.4"
+  dependencies:
+    "@adraffy/ens-normalize": "npm:^1.11.1"
+  peerDependencies:
+    "@ethersproject/providers": 5
+    ethers: 5
+    typescript: ^5
+  checksum: 10/31cab5aa6828123a433d8754d1ebe8bf72bf50a18e8912b16203c6d90d7b2d9ef9a98bb967255d4d380b977d2296c8309862147f52427a213547736c9c72af72
   languageName: node
   linkType: hard
 
@@ -18022,6 +18042,7 @@ __metadata:
     "@ceramicnetwork/ceramic-core": "npm:0.12.4"
     "@emotion/react": "npm:^11.13.0"
     "@emotion/styled": "npm:^11.8.1"
+    "@ensdomains/ethers-patch-v5": "npm:^0.0.4"
     "@ethersproject/abi": "npm:^5.6.0"
     "@ethersproject/providers": "npm:^5.6.0"
     "@fontsource/ibm-plex-mono": "npm:^5.0.12"
