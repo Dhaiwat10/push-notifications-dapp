@@ -1,3 +1,5 @@
+import '@ensdomains/ethers-patch-v5';
+
 // React + Web3 Essentials
 import { Web3OnboardProvider } from '@web3-onboard/react';
 import ReactDOM from 'react-dom/client';

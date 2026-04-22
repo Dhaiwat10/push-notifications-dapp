@@ -26,6 +26,7 @@
     "@babel/runtime": "^7.21.0",
     "@emotion/react": "^11.13.0",
     "@emotion/styled": "^11.8.1",
+    "@ensdomains/ethers-patch-v5": "^0.0.4",
     "@ethersproject/abi": "^5.6.0",
     "@ethersproject/providers": "^5.6.0",
     "@fontsource/ibm-plex-mono": "^5.0.12",
